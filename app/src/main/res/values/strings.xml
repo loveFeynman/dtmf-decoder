@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DTMF Decoder</string>
+    <string name="request_mic">Microphone permission is required</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="detected">Detected:</string>
+    <string name="no_digits">(none)</string>
+</resources>
+
+
